@@ -32,6 +32,19 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Setup Go for Voz Lab
+        uses: actions/setup-go@v5
+        with:
+          go-version: '1.24.11'
+          cache: false
+      - name: Test and package Voz Lab
+        run: |
+          mkdir -p downloads
+          cd apps/voz-lab
+          go test ./...
+          CGO_ENABLED=0 GOOS=windows GOARCH=amd64 go build -trimpath -ldflags="-s -w" -o VozLab.exe .
+          zip -q ../../downloads/VozLab-Portable-v1.2.0.zip VozLab.exe LEIA-ME.md
+          rm VozLab.exe
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload artifact

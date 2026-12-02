@@ -7,14 +7,15 @@ Um laboratório pessoal de ferramentas digitais e projetos autorais. A home reú
 - **YouTube → MP3 / MP4** — aplicativo para Windows disponível.
 - **Fotos Aprimoradas** — ferramenta para aprimorar imagens, em planejamento.
 - **Norte** — aplicativo mobile inspirado no GTD, em desenvolvimento.
+- **Voz Lab** — limpeza e isolamento local de voz, portátil para Windows.
 - **Preço Certo** — pesquisa de ofertas disponíveis e cupons, em planejamento.
 
 ## Visão geral
 
 - Interface responsiva construída com HTML, CSS e JavaScript puros.
 - Busca e filtros por tipo de projeto.
-- Quatro páginas dedicadas em `projects/`, com navegação de volta à home.
-- Não há dependências de build.
+- Cinco páginas dedicadas em `projects/`, com navegação de volta à home.
+- O site não precisa de build para ser visualizado. O fluxo do Pages compila o ZIP portátil do Voz Lab em Go.
 
 ## Executar localmente
 
@@ -39,6 +40,7 @@ site-tools/
     ├── fotos-aprimoradas.html
     ├── norte.html
     ├── preco-certo.html
+    ├── voz-lab.html
     └── project.css
 ```
 
